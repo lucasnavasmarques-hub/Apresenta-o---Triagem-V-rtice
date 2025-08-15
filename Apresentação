@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem sou eu - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #000;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 30px;
+            color: #fff;
+            text-align: center;
+        }
+        .photo-placeholder {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            margin: 0 auto 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid rgba(229, 57, 53, 0.3);
+        }
+        .subtitle {
+            font-size: 28px;
+            line-height: 1.4;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .break-ice {
+            font-size: 24px;
+            font-style: italic;
+            margin-top: 40px;
+            padding: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Quem sou eu</h1>
+            
+            <div class="photo-placeholder">
+                <i class="material-icons" style="font-size: 60px; color: rgba(255, 255, 255, 0.3);">person</i>
+            </div>
+            
+            <p class="subtitle">
+                Me chamo Pedro, da empresa <span class="highlight">VÉRTICE</span>, e ajudo negócios a <br> 
+                [colocar benefício principal para o cliente]
+            </p>
+            
+            <div class="break-ice">
+                Antes de começarmos, como está sendo o seu dia? O café já salvou o meu 😄
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>    
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duração da nossa conversa - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fff;
+            color: #333;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 40px;
+            color: #333;
+            text-align: center;
+        }
+        .timer-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .timer-circle {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 4px solid #e53935;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            position: relative;
+            background-color: rgba(229, 57, 53, 0.05);
+        }
+        .timer-circle::before {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 2px solid rgba(0, 0, 0, 0.1);
+        }
+        .timer-icon {
+            font-size: 80px;
+            color: #e53935;
+        }
+        .timer-text {
+            font-size: 32px;
+            font-weight: 700;
+            color: #333;
+        }
+        .timer-description {
+            font-size: 28px;
+            line-height: 1.5;
+            text-align: center;
+            max-width: 600px;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Duração da nossa conversa</h1>
+            
+            <div class="timer-container">
+                <div class="timer-circle">
+                    <i class="material-icons timer-icon">timer</i>
+                </div>
+                
+                <p class="timer-description">
+                    Nossa reunião vai durar em média <span class="highlight">40 minutos</span>.
+                </p>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O que vamos fazer hoje - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #000;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 40px;
+            color: #fff;
+            text-align: center;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .description {
+            font-size: 28px;
+            line-height: 1.5;
+            text-align: center;
+            margin-bottom: 40px;
+            max-width: 800px;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .impact-container {
+            background-color: rgba(229, 57, 53, 0.1);
+            border-left: 4px solid #e53935;
+            padding: 30px;
+            border-radius: 4px;
+            margin-top: 20px;
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+        }
+        .impact-text {
+            font-size: 24px;
+            font-style: italic;
+            line-height: 1.5;
+            text-align: center;
+        }
+        .impact-icon {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #000;
+            padding: 0 15px;
+        }
+        .impact-icon i {
+            color: #e53935;
+            font-size: 30px;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">O que vamos fazer hoje</h1>
+            
+            <div class="main-content">
+                <p class="description">
+                    Essa reunião vai servir para eu entender mais sobre o seu negócio e verificar se posso te ajudar a <span class="highlight">[objetivo que ela quer atingir]</span>.
+                </p>
+                
+                <div class="impact-container">
+                    <div class="impact-icon">
+                        <i class="material-icons">lightbulb</i>
+                    </div>
+                    <p class="impact-text">
+                        Juntos, vamos transformar desafios em oportunidades reais para o seu crescimento
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sem pressão - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fff;
+            color: #333;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 40px;
+            color: #333;
+            text-align: center;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .handshake-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+        .handshake-icon {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background-color: rgba(229, 57, 53, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            border: 2px solid rgba(229, 57, 53, 0.3);
+        }
+        .handshake-icon i {
+            font-size: 100px;
+            color: #e53935;
+        }
+        .description {
+            font-size: 28px;
+            line-height: 1.5;
+            text-align: center;
+            max-width: 800px;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            margin-top: 30px;
+            background-color: rgba(0, 0, 0, 0.05);
+            padding: 15px 30px;
+            border-radius: 30px;
+        }
+        .trust-badge i {
+            color: #e53935;
+            margin-right: 15px;
+            font-size: 24px;
+        }
+        .trust-text {
+            font-size: 20px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Sem pressão</h1>
+            
+            <div class="main-content">
+                <div class="handshake-container">
+                    <div class="handshake-icon">
+                        <i class="material-icons">handshake</i>
+                    </div>
+                    
+                    <p class="description">
+                        Fica tranquila que eu não vou te vender nada sem antes ter certeza de que posso <span class="highlight">realmente te ajudar</span>.
+                    </p>
+                </div>
+                
+                <div class="trust-badge">
+                    <i class="material-icons">verified_user</i>
+                    <span class="trust-text">Confiança e transparência são nossa prioridade</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro da reunião - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #000;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 40px;
+            color: #fff;
+            text-align: center;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .recording-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+        .recording-icon {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            background-color: rgba(229, 57, 53, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            position: relative;
+            border: 2px solid rgba(229, 57, 53, 0.3);
+        }
+        .recording-icon::before {
+            content: '';
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 2px dashed rgba(229, 57, 53, 0.5);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(0.95);
+                opacity: 1;
+            }
+            70% {
+                transform: scale(1);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(0.95);
+                opacity: 0;
+            }
+        }
+        .recording-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: #e53935;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .recording-circle i {
+            font-size: 30px;
+            color: #fff;
+        }
+        .description {
+            font-size: 28px;
+            line-height: 1.5;
+            text-align: center;
+            max-width: 800px;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        .benefit-tag {
+            display: flex;
+            align-items: center;
+            margin-top: 30px;
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 15px 30px;
+            border-radius: 30px;
+        }
+        .benefit-tag i {
+            color: #e53935;
+            margin-right: 15px;
+            font-size: 24px;
+        }
+        .benefit-text {
+            font-size: 20px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Registro da reunião</h1>
+            
+            <div class="main-content">
+                <div class="recording-container">
+                    <div class="recording-icon">
+                        <div class="recording-circle">
+                            <i class="material-icons">fiber_manual_record</i>
+                        </div>
+                    </div>
+                    
+                    <p class="description">
+                        A reunião está sendo gravada para que eu possa te enviar um resumo de <span class="highlight">tudo o que conversarmos</span>.
+                    </p>
+                </div>
+                
+                <div class="benefit-tag">
+                    <i class="material-icons">summarize</i>
+                    <span class="benefit-text">Você receberá um resumo detalhado após nossa conversa</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entendendo o seu momento - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fff;
+            color: #333;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 50px;
+            color: #333;
+            text-align: center;
+        }
+        .subtitle {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 40px;
+            max-width: 700px;
+            line-height: 1.5;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .questions-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            width: 100%;
+            max-width: 900px;
+        }
+        .question-card {
+            background-color: rgba(0, 0, 0, 0.03);
+            border-radius: 8px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .question-card:hover {
+            background-color: rgba(229, 57, 53, 0.05);
+            transform: translateY(-5px);
+        }
+        .question-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: rgba(229, 57, 53, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .question-icon i {
+            font-size: 40px;
+            color: #e53935;
+        }
+        .question-text {
+            font-size: 22px;
+            line-height: 1.4;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Entendendo o seu momento</h1>
+            
+            <p class="subtitle">
+                Para te ajudar da melhor forma, preciso entender mais sobre o seu negócio e suas necessidades atuais
+            </p>
+            
+            <div class="main-content">
+                <div class="questions-grid">
+                    <div class="question-card">
+                        <div class="question-icon">
+                            <i class="material-icons">account_balance_wallet</i>
+                        </div>
+                        <p class="question-text">
+                            <span class="highlight">Orçamento</span> disponível para investir no seu crescimento
+                        </p>
+                    </div>
+                    
+                    <div class="question-card">
+                        <div class="question-icon">
+                            <i class="material-icons">people</i>
+                        </div>
+                        <p class="question-text">
+                            Quem toma as <span class="highlight">decisões</span> sobre investimentos no negócio
+                        </p>
+                    </div>
+                    
+                    <div class="question-card">
+                        <div class="question-icon">
+                            <i class="material-icons">trending_up</i>
+                        </div>
+                        <p class="question-text">
+                            <span class="highlight">Necessidades</span> e desafios que você enfrenta hoje
+                        </p>
+                    </div>
+                    
+                    <div class="question-card">
+                        <div class="question-icon">
+                            <i class="material-icons">schedule</i>
+                        </div>
+                        <p class="question-text">
+                            <span class="highlight">Tempo</span> ideal para alcançar seus objetivos
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como posso te ajudar - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #000;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 40px;
+            color: #fff;
+            text-align: center;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .value-container {
+            display: flex;
+            width: 100%;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        .value-points {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .value-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            border: 2px solid rgba(229, 57, 53, 0.2);
+        }
+        .value-image-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+        .value-image-placeholder i {
+            font-size: 60px;
+            color: rgba(229, 57, 53, 0.7);
+            margin-bottom: 20px;
+        }
+        .value-image-text {
+            font-size: 18px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        .value-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+        .value-point i {
+            color: #e53935;
+            font-size: 24px;
+            margin-right: 15px;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+        .value-point-text {
+            font-size: 22px;
+            line-height: 1.4;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        .subtitle {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 40px;
+            max-width: 700px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Como posso te ajudar</h1>
+            
+            <p class="subtitle">
+                Com base na minha experiência, posso oferecer insights estratégicos para o crescimento do seu negócio
+            </p>
+            
+            <div class="main-content">
+                <div class="value-container">
+                    <div class="value-points">
+                        <div class="value-point">
+                            <i class="material-icons">trending_up</i>
+                            <p class="value-point-text">
+                                <span class="highlight">Otimização</span> de estratégias de marketing para aumentar o retorno sobre o investimento
+                            </p>
+                        </div>
+                        
+                        <div class="value-point">
+                            <i class="material-icons">lightbulb</i>
+                            <p class="value-point-text">
+                                <span class="highlight">Ideias inovadoras</span> para se destacar no mercado e alcançar novos clientes
+                            </p>
+                        </div>
+                        
+                        <div class="value-point">
+                            <i class="material-icons">assessment</i>
+                            <p class="value-point-text">
+                                <span class="highlight">Análise detalhada</span> de dados para identificar oportunidades de crescimento
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="value-image">
+                        <div class="value-image-placeholder">
+                            <i class="material-icons">insert_photo</i>
+                            <p class="value-image-text">Espaço para resultado ou print de caso de sucesso</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando mais sobre o seu negócio - Vértice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fff;
+            color: #333;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            padding: 40px;
+        }
+        .content {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 64px;
+            margin-bottom: 30px;
+            color: #333;
+            text-align: center;
+        }
+        .subtitle {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 40px;
+            max-width: 700px;
+            line-height: 1.5;
+        }
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        .questions-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            width: 100%;
+            max-width: 900px;
+        }
+        .question-card {
+            background-color: rgba(0, 0, 0, 0.03);
+            border-radius: 8px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .question-card:hover {
+            background-color: rgba(229, 57, 53, 0.05);
+            transform: translateY(-5px);
+            border-left-color: #e53935;
+        }
+        .question-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .question-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(229, 57, 53, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        .question-icon i {
+            font-size: 24px;
+            color: #e53935;
+        }
+        .question-category {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 22px;
+            color: #e53935;
+        }
+        .question-text {
+            font-size: 22px;
+            line-height: 1.4;
+        }
+        .highlight {
+            color: #e53935;
+            font-weight: 600;
+        }
+        .logo {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            color: #e53935;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .triangle-logo {
+            width: 30px;
+            height: 30px;
+            background-color: #e53935;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content">
+            <h1 class="title">Explorando mais sobre o seu negócio</h1>
+            
+            <p class="subtitle">
+                Para entender melhor suas necessidades, vamos conversar sobre diferentes aspectos do seu negócio
+            </p>
+            
+            <div class="main-content">
+                <div class="questions-grid">
+                    <div class="question-card">
+                        <div class="question-header">
+                            <div class="question-icon">
+                                <i class="material-icons">analytics</i>
+                            </div>
+                            <div class="question-category">Situação</div>
+                        </div>
+                        <p class="question-text">
+                            Como está o seu negócio <span class="highlight">hoje</span>?
+                        </p>
+                    </div>
+                    
+                    <div class="question-card">
+                        <div class="question-header">
+                            <div class="question-icon">
+                                <i class="material-icons">priority_high</i>
+                            </div>
+                            <div class="question-category">Problema</div>
+                        </div>
+                        <p class="question-text">
+                            Quais <span class="highlight">desafios</span> mais te preocupam?
+                        </p>
+                    </div>
+                    
+                    <div class="question-card">
+                        <div class="question-header">
+                            <div class="question-icon">
+                                <i class="material-icons">trending_down</i>
+                            </div>
+                            <div class="question-category">Impacto</div>
+                        </div>
+                        <p class="question-text">
+                            O que acontece se esses <span class="highlight">desafios continuarem</span>?
+                        </p>
+                    </div>
+                    
+                    <div class="question-card">
+                        <div class="question-header">
+                            <div class="question-icon">
+                                <i class="material-icons">lightbulb</i>
+                            </div>
+                            <div class="question-category">Necessidade</div>
+                        </div>
+                        <p class="question-text">
+                            O que mudaria se <span class="highlight">conseguíssemos resolver isso</span>?
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="logo">
+            <div class="triangle-logo"></div>
+            <span class="logo-text">VÉRTICE</span>
+        </div>
+    </div>
+</body>
+</html>
